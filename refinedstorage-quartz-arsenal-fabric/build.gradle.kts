@@ -36,10 +36,10 @@ base {
     archivesName.set("refinedstorage-quartz-arsenal-fabric")
 }
 
-val refinedstorageVersion: String by project
+val refinedstorageVersion = providers.gradleProperty("refinedstorageVersion").get()
 
-val commonJava by configurations.existing
-val commonResources by configurations.existing
+val commonJava = configurations.named("commonJava")
+val commonResources = configurations.named("commonResources")
 
 dependencies {
     compileOnly(project(":refinedstorage-quartz-arsenal-common"))

@@ -23,7 +23,7 @@ base {
     archivesName.set("refinedstorage-quartz-arsenal-common")
 }
 
-val refinedstorageVersion: String by project
+val refinedstorageVersion = providers.gradleProperty("refinedstorageVersion").get()
 
 dependencies {
     api("com.refinedmods.refinedstorage:refinedstorage-common:${refinedstorageVersion}")
