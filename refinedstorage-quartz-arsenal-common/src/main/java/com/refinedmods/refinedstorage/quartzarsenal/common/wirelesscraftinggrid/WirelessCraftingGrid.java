@@ -105,7 +105,7 @@ class WirelessCraftingGrid implements CraftingGrid {
     }
 
     private void updateCraftingRecipe(final Player player) {
-        if (craftingRecipe == null) {
+        if (craftingRecipe == null || !canMenuStayOpen(player)) {
             return;
         }
         final CraftingInput.Positioned input = craftingRecipe.getMatrix().asPositionedCraftInput();
@@ -321,7 +321,7 @@ class WirelessCraftingGrid implements CraftingGrid {
 
     @Override
     public boolean canMenuStayOpen(final Player player) {
-        return true;
+        return playerSlotReference.get(player).getItem() instanceof WirelessCraftingGridItem;
     }
 
     private GridOperations createGridOperations(final ResourceType resourceType,
