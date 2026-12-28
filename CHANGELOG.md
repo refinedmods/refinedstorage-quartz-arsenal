@@ -7,6 +7,10 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- Wireless Pattern Grid
+
 ### Fixed
 
 - Items in the Wireless Crafting Grid being duplicated if it is moved out of its slot while it is open.

@@ -16,5 +16,10 @@ public final class CreativeModeTabItems {
             consumer.accept(Items.INSTANCE.getWirelessCraftingGrid().createAtEnergyCapacity());
             consumer.accept(Items.INSTANCE.getCreativeWirelessCraftingGrid().getDefaultInstance());
         }
+        consumer.accept(Items.INSTANCE.getWirelessPatternGrid().getDefaultInstance());
+        if (RefinedStorageApi.INSTANCE.isEnergyRequired()) {
+            consumer.accept(Items.INSTANCE.getWirelessPatternGrid().createAtEnergyCapacity());
+            consumer.accept(Items.INSTANCE.getCreativeWirelessPatternGrid().getDefaultInstance());
+        }
     }
 }

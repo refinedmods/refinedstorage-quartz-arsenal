@@ -20,5 +20,13 @@ public abstract class AbstractClientModInitializer {
                 Items.INSTANCE.getCreativeWirelessCraftingGrid()
             );
         }
+        final KeyMapping openWirelessPatternGrid = KeyMappings.INSTANCE.getOpenWirelessPatternGrid();
+        while (openWirelessPatternGrid != null && openWirelessPatternGrid.consumeClick()) {
+            RefinedStorageApi.INSTANCE.usePlayerSlotReferencedItem(
+                player,
+                Items.INSTANCE.getWirelessPatternGrid(),
+                Items.INSTANCE.getCreativeWirelessPatternGrid()
+            );
+        }
     }
 }
