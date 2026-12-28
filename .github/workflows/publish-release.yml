@@ -13,7 +13,7 @@ jobs:
       project-name: 'Refined Storage - Quartz Arsenal'
       announce: true
       mutation-testing: false
-      sonarqube: true
+      sonarqube: false
       javadoc: false
       curseforge: true
       modrinth: true
