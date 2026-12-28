@@ -289,7 +289,9 @@ class WirelessCraftingGrid implements CraftingGrid {
 
     @Override
     public boolean canMenuStayOpen(final Player player) {
-        return true;
+        return slotReference.resolve(player)
+            .map(stack -> stack.getItem() instanceof WirelessCraftingGridItem)
+            .orElse(false);
     }
 
     private GridOperations createGridOperations(final ResourceType resourceType,
