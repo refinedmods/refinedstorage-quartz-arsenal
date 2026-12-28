@@ -21,6 +21,7 @@ import com.refinedmods.refinedstorage.api.storage.NoopStorage;
 import com.refinedmods.refinedstorage.api.storage.Storage;
 import com.refinedmods.refinedstorage.api.storage.TrackedResourceAmount;
 import com.refinedmods.refinedstorage.common.api.RefinedStorageApi;
+import com.refinedmods.refinedstorage.common.api.grid.GridStatus;
 import com.refinedmods.refinedstorage.common.api.security.PlatformSecurityNetworkComponent;
 import com.refinedmods.refinedstorage.common.api.storage.PlayerActor;
 import com.refinedmods.refinedstorage.common.api.support.network.item.NetworkItemContext;
@@ -243,6 +244,29 @@ class WirelessCraftingGrid implements CraftingGrid {
     @Override
     public Storage getItemStorage() {
         return getStorage().map(Storage.class::cast).orElseGet(NoopStorage::new);
+    }
+
+    @Override
+    public GridStatus getStatus() {
+        if (!context.isBound()) {
+            return GridStatus.UNBOUND;
+        }
+        if (!context.isActive()) {
+            return GridStatus.OUT_OF_ENERGY;
+        }
+        return context.resolveNetwork()
+            .map(WirelessCraftingGrid::getNetworkStatus)
+            .orElseGet(() -> context.isOutOfRange()
+                ? GridStatus.NETWORK_OUT_OF_RANGE
+                : GridStatus.NETWORK_UNREACHABLE);
+    }
+
+    private static GridStatus getNetworkStatus(final Network network) {
+        if (!RefinedStorageApi.INSTANCE.isEnergyRequired()) {
+            return GridStatus.ACTIVE;
+        }
+        final long stored = network.getComponent(EnergyNetworkComponent.class).getStored();
+        return stored > 0 ? GridStatus.ACTIVE : GridStatus.NETWORK_OUT_OF_ENERGY;
     }
 
     @Override
