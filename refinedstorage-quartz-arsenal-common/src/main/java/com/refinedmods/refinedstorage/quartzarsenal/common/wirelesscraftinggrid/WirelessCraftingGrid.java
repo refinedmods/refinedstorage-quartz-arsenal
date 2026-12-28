@@ -247,6 +247,11 @@ class WirelessCraftingGrid implements CraftingGrid {
     }
 
     @Override
+    public boolean isGridActive() {
+        return getStatus() == GridStatus.ACTIVE;
+    }
+
+    @Override
     public GridStatus getStatus() {
         if (!context.isBound()) {
             return GridStatus.UNBOUND;
@@ -267,15 +272,6 @@ class WirelessCraftingGrid implements CraftingGrid {
         }
         final long stored = network.getComponent(EnergyNetworkComponent.class).getStored();
         return stored > 0 ? GridStatus.ACTIVE : GridStatus.NETWORK_OUT_OF_ENERGY;
-    }
-
-    @Override
-    public boolean isGridActive() {
-        final boolean networkActive = context.resolveNetwork()
-            .map(network -> !RefinedStorageApi.INSTANCE.isEnergyRequired()
-                || network.getComponent(EnergyNetworkComponent.class).getStored() > 0)
-            .orElse(false);
-        return networkActive && context.isActive();
     }
 
     @Override
