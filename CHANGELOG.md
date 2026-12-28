@@ -58,6 +58,25 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - Ported to Minecraft 26.1.2.
 
+## [1.0.9] - 2026-12-28
+
+### Fixed
+
+- Support for Refined Storage v2.0.14.
+
+## [1.0.8] - 2026-05-17
+
+### Fixed
+
+- Wireless Crafting Grid reporting duplicate amount of resources.
+
+## [1.0.7] - 2026-04-21
+
+### Fixed
+
+- Wireless Crafting Grid still requiring energy even if Refined Storage is configured not to use energy.
+- You can no longer change the energy capacity to be zero.
+
 ## [1.0.6] - 2025-09-12
 
 ### Fixed
@@ -129,6 +148,9 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 [2.0.2]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v2.0.1...v2.0.2
 [2.0.1]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v1.0.6...v2.0.0
+[1.0.9]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v1.0.8...v1.0.9
+[1.0.8]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v1.0.7...v1.0.8
+[1.0.7]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v1.0.6...v1.0.7
 [1.0.6]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v1.0.5...v1.0.6
 [1.0.5]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v1.0.3...v1.0.4
