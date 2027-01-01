@@ -7,13 +7,13 @@ on:
       - closed
 jobs:
   publish-release:
-    uses: refinedmods/refinedarchitect/.github/workflows/publish-release.yml@v1.8.2
+    uses: refinedmods/refinedarchitect/.github/workflows/publish-release.yml@v2.0.0
     secrets: inherit
     with:
       project-name: 'Refined Storage - Quartz Arsenal'
+      website-slug: 'refined-storage-quartz-arsenal'
       announce: true
       mutation-testing: false
-      sonarqube: true
-      javadoc: false
+      sonarqube: false
       curseforge: true
       modrinth: true

@@ -73,10 +73,6 @@ that are (generally) not relevant to the end-user.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-### Javadoc
-
-Javadoc is available after every release on https://refinedmods.com/javadoc/.
-
 ## Gitflow
 
 This project uses [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
@@ -115,11 +111,6 @@ and ensure that the project can evolve over time.
 
 To avoid brittle tests, tests need to validate behavior. A test cannot rely on the internal code structure, so most
 mocking should be avoided.
-
-### Test coverage
-
-Our [SonarQube quality gate](https://sonarcloud.io/organizations/refinedmods/quality_gates/show/9) requires a minimum
-test coverage percentage of 80%.
 
 ### Mutation testing
 
@@ -185,11 +176,6 @@ The build workflow takes care of the following:
 
 - Running a Gradle build, running our tests in the process and generating an aggregated code coverage report for the API
   modules.
-- Analyzing the code on SonarQube.
-  > Because of
-  > [limitations with SonarQube](https://portal.productboard.com/sonarsource/1-sonarcloud/c/50-sonarcloud-analyzes-external-pull-request),
-  > pull requests originating from a fork aren't analyzed on SonarQube.
-
 - Code style validation with Checkstyle.
 - Mutation and line coverage test with Pitest.
 - Uploading the artifacts on the action.
@@ -219,7 +205,6 @@ The workflow takes care of the following:
 - Running a build.
 - Publishing on [GitHub packages](https://github.com/refinedmods/refinedstorage-quartz-arsenal/packages) and
   CreeperHost Maven.
-- Publishing Javadoc on [GitHub pages](https://github.com/refinedmods/javadoc).
 - Deploying on [GitHub releases](https://github.com/refinedmods/refinedstorage-quartz-arsenal/releases).
 - Announcing the release on Discord and Twitter.
 - Creating a PR that merges `main` back into `develop` to get the changes to `CHANGELOG.md` and `build.gradle`

@@ -12,6 +12,7 @@ import com.refinedmods.refinedstorage.quartzarsenal.common.Items;
 import com.refinedmods.refinedstorage.quartzarsenal.common.Platform;
 import com.refinedmods.refinedstorage.quartzarsenal.common.QuartzArsenalIdentifierUtil;
 import com.refinedmods.refinedstorage.quartzarsenal.common.wirelesscraftinggrid.WirelessCraftingGridItem;
+import com.refinedmods.refinedstorage.quartzarsenal.common.wirelesspatterngrid.WirelessPatternGridItem;
 
 import java.util.function.Supplier;
 
@@ -108,6 +109,34 @@ public class ModInitializer extends AbstractModInitializer {
                 }
             })
         );
+        Items.INSTANCE.setWirelessPatternGrid(
+            callback.register(ContentIds.WIRELESS_PATTERN_GRID, () -> new WirelessPatternGridItem(
+                false,
+                RefinedStorageApi.INSTANCE.getEnergyItemHelper(),
+                RefinedStorageApi.INSTANCE.getNetworkItemHelper()
+            ) {
+                @Override
+                public boolean shouldCauseReequipAnimation(final ItemStack oldStack,
+                                                           final ItemStack newStack,
+                                                           final boolean slotChanged) {
+                    return AbstractModInitializer.allowComponentsUpdateAnimation(oldStack, newStack);
+                }
+            })
+        );
+        Items.INSTANCE.setCreativeWirelessPatternGrid(
+            callback.register(ContentIds.CREATIVE_WIRELESS_PATTERN_GRID, () -> new WirelessPatternGridItem(
+                true,
+                RefinedStorageApi.INSTANCE.getEnergyItemHelper(),
+                RefinedStorageApi.INSTANCE.getNetworkItemHelper()
+            ) {
+                @Override
+                public boolean shouldCauseReequipAnimation(final ItemStack oldStack,
+                                                           final ItemStack newStack,
+                                                           final boolean slotChanged) {
+                    return AbstractModInitializer.allowComponentsUpdateAnimation(oldStack, newStack);
+                }
+            })
+        );
     }
 
     private void registerMenus(final IEventBus eventBus) {
@@ -142,6 +171,13 @@ public class ModInitializer extends AbstractModInitializer {
                 WirelessCraftingGridItem.createEnergyStorage(stack, new ItemAccessEnergyItemContext(ctx))
             ),
             Items.INSTANCE.getWirelessCraftingGrid()
+        );
+        event.registerItem(
+            Capabilities.Energy.ITEM,
+            (stack, ctx) -> new EnergyStorageEnergyHandlerAdapter(
+                WirelessPatternGridItem.createEnergyStorage(stack, new ItemAccessEnergyItemContext(ctx))
+            ),
+            Items.INSTANCE.getWirelessPatternGrid()
         );
     }
 

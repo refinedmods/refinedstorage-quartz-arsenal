@@ -1,6 +1,7 @@
 package com.refinedmods.refinedstorage.quartzarsenal.common;
 
 import com.refinedmods.refinedstorage.quartzarsenal.common.wirelesscraftinggrid.WirelessCraftingGridItem;
+import com.refinedmods.refinedstorage.quartzarsenal.common.wirelesspatterngrid.WirelessPatternGridItem;
 
 import java.util.function.Supplier;
 
@@ -15,6 +16,10 @@ public final class Items {
     private Supplier<WirelessCraftingGridItem> wirelessCraftingGrid;
     @Nullable
     private Supplier<WirelessCraftingGridItem> creativeWirelessCraftingGrid;
+    @Nullable
+    private Supplier<WirelessPatternGridItem> wirelessPatternGrid;
+    @Nullable
+    private Supplier<WirelessPatternGridItem> creativeWirelessPatternGrid;
 
     private Items() {
     }
@@ -33,5 +38,21 @@ public final class Items {
 
     public void setCreativeWirelessCraftingGrid(final Supplier<WirelessCraftingGridItem> supplier) {
         this.creativeWirelessCraftingGrid = supplier;
+    }
+
+    public WirelessPatternGridItem getWirelessPatternGrid() {
+        return requireNonNull(wirelessPatternGrid).get();
+    }
+
+    public void setWirelessPatternGrid(final Supplier<WirelessPatternGridItem> supplier) {
+        this.wirelessPatternGrid = supplier;
+    }
+
+    public WirelessPatternGridItem getCreativeWirelessPatternGrid() {
+        return requireNonNull(creativeWirelessPatternGrid).get();
+    }
+
+    public void setCreativeWirelessPatternGrid(final Supplier<WirelessPatternGridItem> supplier) {
+        this.creativeWirelessPatternGrid = supplier;
     }
 }

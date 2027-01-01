@@ -3,6 +3,8 @@ package com.refinedmods.refinedstorage.quartzarsenal.common;
 public interface Config {
     WirelessCraftingGridEntry getWirelessCraftingGrid();
 
+    WirelessPatternGridEntry getWirelessPatternGrid();
+
     interface WirelessCraftingGridEntry {
         long getEnergyCapacity();
 
@@ -15,5 +17,15 @@ public interface Config {
         long getClearMatrixEnergyUsage();
 
         long getRecipeTransferEnergyUsage();
+    }
+
+    interface WirelessPatternGridEntry {
+        long getEnergyCapacity();
+
+        long getOpenEnergyUsage();
+
+        long getCreatePatternEnergyUsage();
+
+        long getAutocraftingEnergyUsage();
     }
 }

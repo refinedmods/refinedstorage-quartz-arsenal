@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "refinedstorage:quartz_enriched_iron",
+    "P": "#c:ender_pearls",
+    "G": "#refinedstorage:pattern_grids",
+    "A": "refinedstorage:advanced_processor"
+  },
+  "pattern": [
+    "EPE",
+    "EGE",
+    "EAE"
+  ],
+  "result": {
+    "id": "refinedstorage_quartz_arsenal:wireless_pattern_grid"
+  }
+}

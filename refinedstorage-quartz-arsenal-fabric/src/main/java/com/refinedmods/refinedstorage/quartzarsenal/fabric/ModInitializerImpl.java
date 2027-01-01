@@ -13,6 +13,7 @@ import com.refinedmods.refinedstorage.quartzarsenal.common.CreativeModeTabItems;
 import com.refinedmods.refinedstorage.quartzarsenal.common.Items;
 import com.refinedmods.refinedstorage.quartzarsenal.common.Platform;
 import com.refinedmods.refinedstorage.quartzarsenal.common.wirelesscraftinggrid.WirelessCraftingGridItem;
+import com.refinedmods.refinedstorage.quartzarsenal.common.wirelesspatterngrid.WirelessPatternGridItem;
 
 import me.shedaniel.autoconfig.AutoConfig;
 import me.shedaniel.autoconfig.serializer.Toml4jConfigSerializer;
@@ -88,6 +89,36 @@ public class ModInitializerImpl extends AbstractModInitializer implements Refine
                 }
             })
         );
+        Items.INSTANCE.setWirelessPatternGrid(
+            callback.register(ContentIds.WIRELESS_PATTERN_GRID, () -> new WirelessPatternGridItem(
+                false,
+                refinedStorageApi.getEnergyItemHelper(),
+                refinedStorageApi.getNetworkItemHelper()
+            ) {
+                @Override
+                public boolean allowComponentsUpdateAnimation(final Player player,
+                                                              final InteractionHand hand,
+                                                              final ItemStack oldStack,
+                                                              final ItemStack newStack) {
+                    return AbstractModInitializer.allowComponentsUpdateAnimation(oldStack, newStack);
+                }
+            })
+        );
+        Items.INSTANCE.setCreativeWirelessPatternGrid(
+            callback.register(ContentIds.CREATIVE_WIRELESS_PATTERN_GRID, () -> new WirelessPatternGridItem(
+                true,
+                refinedStorageApi.getEnergyItemHelper(),
+                refinedStorageApi.getNetworkItemHelper()
+            ) {
+                @Override
+                public boolean allowComponentsUpdateAnimation(final Player player,
+                                                              final InteractionHand hand,
+                                                              final ItemStack oldStack,
+                                                              final ItemStack newStack) {
+                    return AbstractModInitializer.allowComponentsUpdateAnimation(oldStack, newStack);
+                }
+            })
+        );
     }
 
     private void registerCapabilities() {
@@ -98,6 +129,9 @@ public class ModInitializerImpl extends AbstractModInitializer implements Refine
         EnergyStorage.ITEM.registerForItems((stack, context) ->
             new EnergyStorageAdapter(WirelessCraftingGridItem.createEnergyStorage(stack,
                 new ContainerItemContextEnergyItemContext(context))), Items.INSTANCE.getWirelessCraftingGrid());
+        EnergyStorage.ITEM.registerForItems((stack, context) ->
+            new EnergyStorageAdapter(WirelessPatternGridItem.createEnergyStorage(stack,
+                new ContainerItemContextEnergyItemContext(context))), Items.INSTANCE.getWirelessPatternGrid());
     }
 
     private void registerCreativeModeTabListener(final RefinedStorageApi refinedStorageApi) {

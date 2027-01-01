@@ -1,5 +1,6 @@
 package com.refinedmods.refinedstorage.quartzarsenal.neoforge;
 
+import com.refinedmods.refinedstorage.common.autocrafting.patterngrid.PatternGridScreen;
 import com.refinedmods.refinedstorage.common.grid.screen.CraftingGridScreen;
 import com.refinedmods.refinedstorage.quartzarsenal.common.AbstractClientModInitializer;
 import com.refinedmods.refinedstorage.quartzarsenal.common.ContentNames;
@@ -38,6 +39,7 @@ public class ClientModInitializer extends AbstractClientModInitializer {
     @SubscribeEvent
     public static void onRegisterMenuScreens(final RegisterMenuScreensEvent e) {
         e.register(Menus.INSTANCE.getWirelessCraftingGrid(), CraftingGridScreen::new);
+        e.register(Menus.INSTANCE.getWirelessPatternGrid(), PatternGridScreen::new);
     }
 
     @SubscribeEvent
@@ -53,5 +55,14 @@ public class ClientModInitializer extends AbstractClientModInitializer {
         );
         e.register(openWirelessCraftingGrid);
         KeyMappings.INSTANCE.setOpenWirelessCraftingGrid(openWirelessCraftingGrid);
+
+        final KeyMapping openWirelessPatternGrid = new KeyMapping(
+            ContentNames.OPEN_WIRELESS_PATTERN_GRID_TRANSLATION_KEY,
+            KeyConflictContext.IN_GAME,
+            InputConstants.UNKNOWN,
+            category
+        );
+        e.register(openWirelessPatternGrid);
+        KeyMappings.INSTANCE.setOpenWirelessPatternGrid(openWirelessPatternGrid);
     }
 }

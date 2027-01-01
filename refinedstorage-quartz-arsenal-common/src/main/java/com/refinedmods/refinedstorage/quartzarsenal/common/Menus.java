@@ -1,6 +1,7 @@
 package com.refinedmods.refinedstorage.quartzarsenal.common;
 
 import com.refinedmods.refinedstorage.quartzarsenal.common.wirelesscraftinggrid.WirelessCraftingGridContainerMenu;
+import com.refinedmods.refinedstorage.quartzarsenal.common.wirelesspatterngrid.WirelessPatternGridContainerMenu;
 
 import java.util.function.Supplier;
 
@@ -14,6 +15,8 @@ public final class Menus {
 
     @Nullable
     private Supplier<MenuType<WirelessCraftingGridContainerMenu>> wirelessCraftingGrid;
+    @Nullable
+    private Supplier<MenuType<WirelessPatternGridContainerMenu>> wirelessPatternGrid;
 
     private Menus() {
     }
@@ -24,5 +27,13 @@ public final class Menus {
 
     public MenuType<WirelessCraftingGridContainerMenu> getWirelessCraftingGrid() {
         return requireNonNull(wirelessCraftingGrid).get();
+    }
+
+    public void setWirelessPatternGrid(final Supplier<MenuType<WirelessPatternGridContainerMenu>> supplier) {
+        this.wirelessPatternGrid = supplier;
+    }
+
+    public MenuType<WirelessPatternGridContainerMenu> getWirelessPatternGrid() {
+        return requireNonNull(wirelessPatternGrid).get();
     }
 }

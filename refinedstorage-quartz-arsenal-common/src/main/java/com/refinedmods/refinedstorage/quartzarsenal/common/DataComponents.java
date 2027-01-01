@@ -5,6 +5,7 @@ import com.refinedmods.refinedstorage.quartzarsenal.common.wirelesscraftinggrid.
 import java.util.function.Supplier;
 
 import net.minecraft.core.component.DataComponentType;
+import net.minecraft.world.item.component.CustomData;
 import org.jspecify.annotations.Nullable;
 
 import static java.util.Objects.requireNonNull;
@@ -14,6 +15,8 @@ public final class DataComponents {
 
     @Nullable
     private Supplier<DataComponentType<WirelessCraftingGridState>> wirelessCraftingGridState;
+    @Nullable
+    private Supplier<DataComponentType<CustomData>> wirelessPatternGridState;
 
     private DataComponents() {
     }
@@ -26,5 +29,13 @@ public final class DataComponents {
         @Nullable final Supplier<DataComponentType<WirelessCraftingGridState>> supplier
     ) {
         this.wirelessCraftingGridState = supplier;
+    }
+
+    public DataComponentType<CustomData> getWirelessPatternGridState() {
+        return requireNonNull(wirelessPatternGridState).get();
+    }
+
+    public void setWirelessPatternGridState(@Nullable final Supplier<DataComponentType<CustomData>> supplier) {
+        this.wirelessPatternGridState = supplier;
     }
 }
