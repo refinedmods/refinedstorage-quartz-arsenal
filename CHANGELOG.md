@@ -7,6 +7,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [2.1.0] - 2027-01-01
+
 ### Added
 
 - Wireless Pattern Grid
@@ -146,7 +148,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - You can now configure the energy usage of the Wireless Crafting Grid's recipe transfer and autocrafting.
 - You can now use the Wireless Crafting Grid without being connected to a network.
 
-[unreleased]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v2.0.8...HEAD
+[unreleased]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v2.1.0...HEAD
+[2.1.0]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v2.0.8...v2.1.0
 [2.0.8]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v2.0.7...v2.0.8
 [2.0.7]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v2.0.6...v2.0.7
 [2.0.6]: https://github.com/refinedmods/refinedstorage-quartz-arsenal/compare/v2.0.5...v2.0.6
