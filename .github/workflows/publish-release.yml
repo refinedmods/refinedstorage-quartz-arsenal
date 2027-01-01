@@ -11,6 +11,7 @@ jobs:
     secrets: inherit
     with:
       project-name: 'Refined Storage - Quartz Arsenal'
+      website-slug: 'refined-storage-quartz-arsenal'
       announce: true
       mutation-testing: false
       sonarqube: false
