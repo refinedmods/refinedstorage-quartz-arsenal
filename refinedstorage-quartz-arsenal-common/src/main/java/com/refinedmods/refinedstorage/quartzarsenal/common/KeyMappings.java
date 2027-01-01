@@ -8,6 +8,8 @@ public final class KeyMappings {
 
     @Nullable
     private KeyMapping openWirelessCraftingGrid;
+    @Nullable
+    private KeyMapping openWirelessPatternGrid;
 
     private KeyMappings() {
     }
@@ -19,5 +21,14 @@ public final class KeyMappings {
     @Nullable
     public KeyMapping getOpenWirelessCraftingGrid() {
         return openWirelessCraftingGrid;
+    }
+
+    public void setOpenWirelessPatternGrid(final KeyMapping openWirelessPatternGrid) {
+        this.openWirelessPatternGrid = openWirelessPatternGrid;
+    }
+
+    @Nullable
+    public KeyMapping getOpenWirelessPatternGrid() {
+        return openWirelessPatternGrid;
     }
 }

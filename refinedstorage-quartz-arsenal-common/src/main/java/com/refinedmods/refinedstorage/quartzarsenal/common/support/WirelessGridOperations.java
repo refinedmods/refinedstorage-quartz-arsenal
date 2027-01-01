@@ -1,4 +1,4 @@
-package com.refinedmods.refinedstorage.quartzarsenal.common.wirelesscraftinggrid;
+package com.refinedmods.refinedstorage.quartzarsenal.common.support;
 
 import com.refinedmods.refinedstorage.api.network.impl.node.grid.GridWatcherManager;
 import com.refinedmods.refinedstorage.api.network.node.grid.GridExtractMode;
@@ -10,14 +10,14 @@ import com.refinedmods.refinedstorage.api.storage.InsertableStorage;
 import com.refinedmods.refinedstorage.common.Platform;
 import com.refinedmods.refinedstorage.common.api.support.network.item.NetworkItemContext;
 
-class WirelessCraftingGridOperations implements GridOperations {
+class WirelessGridOperations implements GridOperations {
     private final GridOperations delegate;
     private final NetworkItemContext context;
     private final GridWatcherManager watchers;
 
-    WirelessCraftingGridOperations(final GridOperations delegate,
-                                   final NetworkItemContext context,
-                                   final GridWatcherManager watchers) {
+    WirelessGridOperations(final GridOperations delegate,
+                           final NetworkItemContext context,
+                           final GridWatcherManager watchers) {
         this.delegate = delegate;
         this.context = context;
         this.watchers = watchers;
