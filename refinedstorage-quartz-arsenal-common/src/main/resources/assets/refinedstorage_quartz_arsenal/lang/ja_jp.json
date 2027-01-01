@@ -3,7 +3,10 @@
   "key.category.refinedstorage_quartz_arsenal.keymappings": "Refined Storage - Quartz Arsenal",
   "item.refinedstorage_quartz_arsenal.wireless_crafting_grid": "無線クラフトグリッド",
   "item.refinedstorage_quartz_arsenal.creative_wireless_crafting_grid": "クリエイティブ無線クラフトグリッド",
+  "item.refinedstorage_quartz_arsenal.wireless_pattern_grid": "Wireless Pattern Grid",
+  "item.refinedstorage_quartz_arsenal.creative_wireless_pattern_grid": "Creative Wireless Pattern Grid",
   "key.refinedstorage_quartz_arsenal.open_wireless_crafting_grid": "無線クラフトグリッドを開く",
+  "key.refinedstorage_quartz_arsenal.open_wireless_pattern_grid": "Open Wireless Pattern Grid",
   "text.autoconfig.refinedstorage_quartz_arsenal.title": "Refined Storage - Quartz Arsenal コンフィグ",
   "refinedstorage_quartz_arsenal.configuration.title": "Refined Storage - Quartz Arsenal コンフィグ",
   "refinedstorage_quartz_arsenal.configuration.section.refinedstorage_quartz_arsenal.common.toml": "Refined Storage - Quartz Arsenal コンフィグ",
@@ -21,5 +24,15 @@
   "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.clearMatrixEnergyUsage": "スロット上をクリアする時のエネルギー使用量",
   "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.clearMatrixEnergyUsage.tooltip": "無線クラフトグリッドでクラフトグリッド上のアイテムをクリアする時に使用するエネルギー。",
   "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.recipeTransferEnergyUsage": "レシピ転送のエネルギー使用量",
-  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.recipeTransferEnergyUsage.tooltip": "無線クラフトグリッドでレシピを転送する時に使用するエネルギー。"
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.recipeTransferEnergyUsage.tooltip": "無線クラフトグリッドでレシピを転送する時に使用するエネルギー。",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid": "Wireless Pattern Grid",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.tooltip": "Configuration for the Wireless Pattern Grid.",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.energyCapacity": "Energy capacity",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.energyCapacity.tooltip": "The energy capacity of the Wireless Pattern Grid.",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.openEnergyUsage": "Open energy usage",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.openEnergyUsage.tooltip": "The energy usage of opening the Wireless Pattern Grid.",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.createPatternEnergyUsage": "Create pattern energy usage",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.createPatternEnergyUsage.tooltip": "The energy usage of creating a pattern in the Wireless Pattern Grid.",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.autocraftingEnergyUsage": "Autocrafting energy usage",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.autocraftingEnergyUsage.tooltip": "The energy usage of autocrafting a resource with the Wireless Pattern Grid."
 }
