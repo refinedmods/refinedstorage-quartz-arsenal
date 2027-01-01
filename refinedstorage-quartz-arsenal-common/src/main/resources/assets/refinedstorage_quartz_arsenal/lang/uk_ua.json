@@ -3,7 +3,10 @@
   "key.category.refinedstorage_quartz_arsenal.keymappings": "Refined Storage - Quartz Arsenal",
   "item.refinedstorage_quartz_arsenal.wireless_crafting_grid": "Бездротовий термінал майстрування",
   "item.refinedstorage_quartz_arsenal.creative_wireless_crafting_grid": "Творчий бездротовий термінал майстрування",
+  "item.refinedstorage_quartz_arsenal.wireless_pattern_grid": "Wireless Pattern Grid",
+  "item.refinedstorage_quartz_arsenal.creative_wireless_pattern_grid": "Creative Wireless Pattern Grid",
   "key.refinedstorage_quartz_arsenal.open_wireless_crafting_grid": "Відкрити бездротовий термінал майстрування",
+  "key.refinedstorage_quartz_arsenal.open_wireless_pattern_grid": "Open Wireless Pattern Grid",
   "text.autoconfig.refinedstorage_quartz_arsenal.title": "Конфігурація Refined Storage - Quartz Arsenal",
   "refinedstorage_quartz_arsenal.configuration.title": "Конфігурація Refined Storage - Quartz Arsenal",
   "refinedstorage_quartz_arsenal.configuration.section.refinedstorage_quartz_arsenal.common.toml": "Конфігурація Refined Storage - Quartz Arsenal",
@@ -21,5 +24,15 @@
   "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.clearMatrixEnergyUsage": "Споживання енергії на очищення сітки",
   "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.clearMatrixEnergyUsage.tooltip": "Енергія, яку споживає бездротовий термінал майстрування на очищення сітки.",
   "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.recipeTransferEnergyUsage": "Споживання енергії на переміщення рецепта",
-  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.recipeTransferEnergyUsage.tooltip": "Енергія, яку споживає бездротовий термінал майстрування на переміщення рецепта у сітку."
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.recipeTransferEnergyUsage.tooltip": "Енергія, яку споживає бездротовий термінал майстрування на переміщення рецепта у сітку.",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid": "Wireless Pattern Grid",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.tooltip": "Configuration for the Wireless Pattern Grid.",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.energyCapacity": "Energy capacity",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.energyCapacity.tooltip": "The energy capacity of the Wireless Pattern Grid.",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.openEnergyUsage": "Open energy usage",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.openEnergyUsage.tooltip": "The energy usage of opening the Wireless Pattern Grid.",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.createPatternEnergyUsage": "Create pattern energy usage",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.createPatternEnergyUsage.tooltip": "The energy usage of creating a pattern in the Wireless Pattern Grid.",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.autocraftingEnergyUsage": "Autocrafting energy usage",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessPatternGrid.autocraftingEnergyUsage.tooltip": "The energy usage of autocrafting a resource with the Wireless Pattern Grid."
 }
